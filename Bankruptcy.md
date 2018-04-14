@@ -1,4 +1,5 @@
-![Bankruptcy attorney](https://qph.ec.quoracdn.net/main-qimg-81735e4379ee35c5425e67d7ceb50cf1)# Bankruptcy attorney that you should raise a red flag
+![Bankruptcy attorney](https://qph.ec.quoracdn.net/main-qimg-81735e4379ee35c5425e67d7ceb50cf1)
+# Bankruptcy attorney that you should raise a red flag
 Not all bankruptcy attorneys will guarantee you success while filing for bankruptcy. There are some who charge more than the quality of their services, while others charge a reasonable fee but do not have time for their clients. While it is not easy to tell if the bankruptcy attorney will offer you a quality service, you can still observe for characteristics of a lousy bankruptcy attorney when you go for a free consultation. In this article, we provide you some of the characteristics of a bad bankruptcy attorney.
 
 A bankruptcy attorney who keeps you waiting
