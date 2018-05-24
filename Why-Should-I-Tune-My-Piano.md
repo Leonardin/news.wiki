@@ -14,6 +14,4 @@ If a piano player is going to get used to the wrong feel and sound of a piano, h
 
 With regular piano tuning sessions, it makes it possible to identify serious problems with pianos and perform the required repairs before it can get worse. Remember, if the damage to a piano is worse, it is going to cost you a lot of money. But, with a well-maintained piano it gives you an advantage if you want to sell it, it can appreciate in value thereby leaving you much richer. 
 
-If you want to tell whether your piano needs to be tuned you can hire a professional [piano tuner](http://tampapianotuning.com/) who will play it and listen to the sound. Most beginners find it hard to discover if a piano is out of tune by ear. 
-
-Image credit: [artcomstudio](https://pixabay.com/en/piano-hand-playing-piano-keyboard-3402557/). 
+If you want to tell whether your piano needs to be tuned you can hire a professional [piano tuner](http://tampapianotuning.com/) who will play it and listen to the sound. Most beginners find it hard to discover if a piano is out of tune by ear.
