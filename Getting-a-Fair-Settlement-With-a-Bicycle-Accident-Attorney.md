@@ -10,4 +10,4 @@ You will also be asked about the bike you were riding.  Most likely, you will be
 
 Of course, the court will also want to know about your injuries.  What injuries were sustained during the biking accident, where treatment was done, and what treatment was received will be the main three questions.  Other questions may include are you still receiving treatment, and if so, how long is it expected to last, will there be any long term effects, were you wearing a helmet, what clothing were you wearing, and do you expect to fully recover?  
 
-If you have been involved in a bike accident, obtain the services of a professional[bicycle accident attorney](https://rojaslawgroup.com/practice-areas/bicycle-accidents/)  to help you receive the compensation you deserve.
+If you have been involved in a bike accident, obtain the services of a professional [bicycle accident attorney](https://rojaslawgroup.com/practice-areas/bicycle-accidents/)  to help you receive the compensation you deserve.
