@@ -1,0 +1,15 @@
+You will be able to stay off the grid with the help of a high-quality generator service. But how can you tell which one will be the best for you?  By utilizing the following tips, you can be sure to find the right service for you. 
+
+First, you want to investigate the generator service technician that will be fixing your generator.  What does their background look like?  If you want to find the best technician or company, you can ask around for referrals.  Friends, neighbors, and coworkers may be able to provide you with generator services that they have worked with before. 
+
+You may also want to look online to see if there are any reviews left about the service you are thinking about.  Facebook and other social media pages may have reviews left by customers that have been satisfied or less than satisfied.  You can also Google the generator service to see if any reviews have been left elsewhere. 
+
+Once you have found the service provider you want to work with, you will need to keep up with basic maintenance.  This includes changing the oil every 50 to 60 hours of running time, replacing the oil filters each time the oil is changed, and changing the spark plugs every 100 hours.  You should also clean the generator yearly and inspect it for any leaks.  The battery will need to be checked to make sure there is not any corrosion on the battery itself or on the connections.  You may want to check your owners manual to determine how often each of these needs to be done according to the manufacturer’s instructions.  Batteries should be changed every 24 to 30 months in order to ensure the engine runs properly. 
+
+Many generator services will offer preventative maintenance on generators.  Some find it silly to do this, but it is wise to partake in this.  Preventative maintenance will help service technicians find out where problems are so that they can be corrected right away.  Not only will they do the things listed above, but some will check samples of the oil and coolant.  This is done to make sure that your generator is running the best that it can be.  The sample readings will not only tell about the engine wear but also how well the coolant is protecting the engine.  It will also signal if there are any radiator issues before they become a huge issue. 
+
+Other preventative maintenance programs that generator services may offer include looking at the engine controls, safeties, shutdowns, air movement, and more.  
+
+A generator should be tested at least once a year. [generator services](https://www.midfloridadiesel.com/generator-services/) recommend that semi-annually or quarterly checks be done for those that use their generators on a regular basis.  
+
+By enlisting the help of  generator services, you can be sure that your engine will last a long time.  Preventative maintenance will keep the generator working its best so you can be sure you will be able to stay off the grid if need be.
