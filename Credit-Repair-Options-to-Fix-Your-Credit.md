@@ -12,8 +12,8 @@ You may wonder why you would want to look at all three credit reports.  This is 
 
 Now be advised that if you do find an error, you can not just tell your credit repair agency to have it removed.  Nor can you call the credit report bureau and ask to have it removed unless you have proof.  You will need documentation that it does not belong on your credit report.  This might be as simple as furnishing your divorce decree if the debt that is listed is your ex-spouses.  
 
-However, there are times when it can be very hard to remove a mistake as you may not have documentation.  This is where a [credit repair](https://supercreditrepair.com/) agency will come in handy.  They have a way to fight with the credit report bureaus to determine if there is a mistake in the report. 
+However, there are times when it can be very hard to remove a mistake as you may not have documentation.  This is where a credit repair agency will come in handy.  They have a way to fight with the credit report bureaus to determine if there is a mistake in the report. 
 
 Credit report agencies have 30 days to respond to all disputes, but in some cases can have 45 days.  However, it can take longer than this to have your credit repaired.  It is best to discuss this with the credit repair agency that you hire. 
 
-While you can do credit repair on your own, it may be in your best interest to hire a professional to assist you in this matter.  A credit repair agency will know things to look for in your credit report and will be ready to offer sound and valuable advice that can assist one in getting their credit score back to where it should be.
+While you can do [credit repair](https://supercreditrepair.com/) on your own, it may be in your best interest to hire a professional to assist you in this matter.  A credit repair agency will know things to look for in your credit report and will be ready to offer sound and valuable advice that can assist one in getting their credit score back to where it should be.
