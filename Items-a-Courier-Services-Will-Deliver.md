@@ -1,0 +1,14 @@
+
+Courier services are perfect for individuals that do not have the time to wait for overnight service or the US Postal Service to deliver items needed.  However, there are things that you may wonder if a courier will deliver.  Here are items that a courier service will deliver for you or your business. 
+
+If you are a wine drinker or need extra wine for an occasion, a courier can deliver this beverage.  There are many wine businesses that will have a courier pick up a shipment for them to be delivered in a few hours for a gala or a charity event.  This is a great idea to keep in mind if you are getting married or throwing a retirement party.  Should you run out of wine, you can easily contact the courier and have it delivered as soon as possible at your event!
+
+While many of us prefer not to think about death, you should know that a courier can deliver a casket.  The casket, of course, will not have a body in it.  Caskets can utilize this delivery.  If a funeral home needs a particular casket for a funeral that is later that day or the next day, casket companies can have the coffin delivered where it needs to be. 
+
+Are you a small restaurant owner?  Do you have a specialty that is out of this world, and people are slowly starting to find out about it?  Do you know what you would do if you had a rush of people, and they all ordered the steak that is well-known by your customers but you were running low?  A courier service can help.  You can have them deliver the steak or any other ingredients that you need in order to make what your restaurant is known for. 
+
+Couriers can also deliver a wide variety of medical supplies and records.  Say you are a dentist and are performing a root canal.  You have already started but need a special element to finish it.  You can count on a courier service to deliver what you need in the shortest amount of time. Perhaps your office will need a medical document signed by someone, but the person does not have access to a fax machine.  Here a courier can also come in handy. 
+
+Let us say you have a large function to attend that is very important.  As you are setting out all your wardrobe the day of the function, you notice your high heel has snapped off.  You do not have time to go to the store and purchase a new pair.  A courier service can be of great benefit to you.  You can order the high heels you need and have them delivered via a courier in a quick manner.  You could also do this with any jewelry that you may need. 
+
+As you can see, a [courier service](https://www.getsamedaydelivery.com/) is very beneficial to many individuals.  These services are fast and efficient at what they do, and you can be guaranteed that your items will arrive on time and in great shape. 
