@@ -1,0 +1,15 @@
+A 203K Loan remodel project can be something that allows you as a homeowner to upgrade your home without having to spend a fortune.  With this kind of loan, you will not have to worry about having multiple payments.  Large amounts of funding are available for those that qualify to repair or remodel a primary residence. This funding is available to those that are first-time financers or those refinancing a home.  Only a 3.5% down payment is required. 
+
+With a 203K loan remodel, there are many benefits.  You will not have the extra expenses of that a second or third loan would entail.  With one loan, there will be one interest rate and you will only have to pay closing costs once.  
+
+In order to be eligible for a 203K loan remodel, the home must be at least one year old.  It must also meet the requirements for local Federal Housing Authority price guidelines.  
+
+One huge advantage of a 203K loan remodel is that if you have an older home that has bad plumbing, this loan can help fix that issue.  Plumbing issues can be rather expensive, but if they are rolled into a 203K loan remodel, it can be much more feasible to have them fixed. Many homeowners are glad to have this loan offered as they do not need to dip into any personal savings.  The Full 203K loan amount is valid for anything over $35,000. Under this program, generally, a HUD inspector that is certified is not required. 
+
+This program can help individuals make modern changes to a home.  Roofs can be replaced, as can furnaces and air units.  Structural changes can also be made using this loan program.  Many have used this to update landscapes, change the appearance of the outside of the home, use it for energy conservation, or other safety issues.  It can also be used for homes that need to be updated for those with disabilities.  Should there be any health concerns with the home, this program will allow you to fix them. 
+
+If you are interested in this loan program but do not have huge projects to undertake, you can consider doing a streamlined version.  This is for homes that have work of less than $35,000 to do.  Various projects that this might entail include fixing gutters and downspouts, painting, weatherizing or waterproofing, or purchasing appliances.  Kitchens can be remodeled without adding making any structural changes.  You can also make your home accessible for those with a disability.  And if the house had issues with lead paint, this loan is a great option to help with this problem. Under this program, a septic system can be repaired, a well can be replaced, the basement can be waterproofed, and doors and windows can be replaced.  Any existing HVAC problems can be addressed with the streamlined program. 
+
+## With the streamlined program, a certified HUD inspector will be needed.  
+
+If you are interested in applying for a [203K loan remodel](https://www.hybridgc.com/services/203k-loan-remodel/), be sure to find a construction company that is familiar with this type of loan.  This will benefit you as you will not have to explain things that your loan can or can not cover. 
