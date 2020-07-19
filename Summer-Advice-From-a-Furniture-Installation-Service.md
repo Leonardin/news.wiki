@@ -1,0 +1,15 @@
+When you think about it, a furniture installation service sees a lot of different ways to decorate a home.  If you are uncertain about how something may look, you may find a furniture installation service to be of great assistance.  Here we have provided some of the best summer tips from one of these installation services. 
+
+If you have a patio, and wish to make it a serene place to hang out on warm summer nights, your decor will be the key in succeeding.  One amazing idea is to create a space that is gorgeous is to make a “green” wall.  First, construct a slat wall.  This can be painted any color, but if you want to make your plants pop, consider going with a white or a neutral colored wall.  
+
+Next you will want to find planters that have a flat back on them.  These are easily attacked with zip ties.  Plant any type of flower you desire, or you can use it for herbs and spices as well.  The more types of flowers and plants, the more interesting this space will look.  
+
+If you like patterns, you may wish to consider adding a pattern to your patio flooring.  Cement floors can easily be jazzed up using paint and stencils.  One furniture installation service said they saw a cement patio slab painted a light blue, with darker blues in medallions.  With various stencils and patterns, you can create a look that is just for you. 
+
+We were also advised by one furniture installation service that an outdoor dining spot is a must if you plan on grilling out a lot.  Pick a table that suits your needs, and then pair it up with comfortable chairs.  For a chic, Boho look, pick chairs that are bright and mismatched.  Or go with a wicker set that reminds you of your grandmother’s set.  Whatever you choose, be sure to add extra touches, such as fun plates and cups or colorful napkins.  If you do not have enough chairs, you can also use a smaller sofa made for outdoor use on one side of the table. 
+
+Lighting is another way to make a serene place.  There are a variety of solar powered lights on the market today.  Furniture installation services suggest picking up various lights you like to decorate with.  An easy way to decorate with these aremto find some attractive pots that you like.  Fill them with cement and then place a 2 X 4 slabs of wood in the cement while it is still wet.  Allow it to dry and then use string lights to either wrap around the slab of wood or string the lights from one pot to the other.  You can paint the slab of wood if you desire or you can decorate the pot.  
+
+If you have a cemented patio, you can purchase some heavy indoor/outdoor curtains to create a small oasis that keeps excess heat out.  Invest in a ceiling fan, some great furniture, and you will have a place where you can relax and get away from it all. 
+
+By following these tips provided by [furniture installation services](https://qualityinstallers.net/office-furniture-installation-dallas-tx/), you can create a backyard getaway that others will be in awe of.  These are easy to put together but will look like you spend a fortune creating them.
