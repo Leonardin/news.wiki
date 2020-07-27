@@ -1,0 +1,15 @@
+If you are hiring a custom home builder, you are in for an exciting time!  How great it feels to plan a home that you have always dreamed of, only to have it come true!  When thinking about custom home builder ideas, there is a lot to take in and think about.  Here are a few ideas that we hope help you think of ways to have the home that you have always wanted. 
+
+One idea that we absolutely love is the idea of a hidden room.  Whatever you want to use this room for, it is a dream come true.  Perhaps you will use it for your child, so they can read?  Maybe you will want to have it as a space where you can meditate or just get away from it all.  It does not need to be a large room.  It can be a room underneath a set of stairs.  Or behind a wall.  Your custom home builder can provide suggestions if this is an idea that you like. 
+
+Perhaps you will find that you really want built in book cases.  This is something to let your contractor know up front.  If it is important to you to have lots of storage for books, movies, pictures, and other things, this idea is something that can easily be incorporated in every room. 
+
+If you like to entertain, perhaps you will want your custom home builder to design a space that goes from indoors to outdoors.  This will allow you to entertain either place.  Many spaces can go right from inside to outside with some sliding glass doors.  The outdoor area can even be designed to withstand rainy days by adding indoor/outdoor curtains that are heavy to block out pouring rain or wind. 
+
+And what about open designs?  If you entertain a lot, this could be a great idea for you.  Perhaps your kitchen and living room will be one huge space where people can cook while engaging with others watching TV.  An open floor design is something that has become quite popular over the last few years.  
+
+If you are all about clothes, shoes, or accessories, it might be important for you to have a large walk in closet.  This will allow you to have plenty of space so your bedroom does not get cluttered.  Now is the time to think about this if you are having your home built.  There are many people that say they wish they had added extra storage or a larger closet because they do not have room for all their belongings. 
+
+You should also think about what you or your family like to do.  Do you like to watch movies or TV together?  Perhaps there are games that you all love to play?  If so, consider adding a large room for media.  This could include a large TV, comfortable chairs with plenty of pillows and blankets, a closet full of your favorite games, a shelf for your favorite movies, and a gaming system to play Mario or other games you enjoy!
+
+While there is a lot to think about when you are designing your new home, a [custom home builder](https://vitalehomes.com/chasewood-at-watergrass/) can assist you with questions or concerns you have.  Do not be afraid to tell them exactly what you want as this is supposed to be the house that you have always wanted!
