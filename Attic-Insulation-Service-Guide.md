@@ -1,0 +1,15 @@
+You know that your attic needs insulation, but you may not be aware of how much or what R-Value it should be.  With our attic insulation service guide, you can be sure that you have the proper attic insulation for your home.
+
+One of the most crucial things you can do when looking into attic insulation services is to be certain you select the appropriate supplies.  A good attic insulation service will be able to make sure you do.  With quite a few brands and various kinds of packing, it can be hard for a consumer to understand where to even begin.  One thing that you should remember is that the higher the R-value is, the more reliable the insulation will serve its purpose.  Likewise, you'll need to keep in mind that while the R-value can help tremendously, you still need to have a quality attic insulation service to notice the best results.
+
+One insulation that's been around the longest is Cellulose.  Cellulose possesses an R-value of 3.8 per inch.  It's quite reasonably priced.  It's generally blown into the attic and can be placed over existing insulation.  Cellulose is manufactured from different elements, including cardboard, paper, hay, cloth, and jute.
+
+The second variety of insulation that's recommended is fiberglass.  Containing an R-value of 2.7 per inch, this too is a reasonably priced building material.  Constructed from glass fibers that are tightly intertwined, this can come in huge cylinders called batts.  It additionally can be loose-filled like Cellulose.  This packing is extremely popular in the United States.  However, many people do not care to use it due to it easily irritating the skin.  Should you choose to use fiberglass for packing, your safest bet is to hire an [attic insulation service](https://www.doneriteinsulation.com/) to assist you.  If you pick to do the fiberglass insulation yourself, be sure to don protective clothing and a mask.
+
+People are surprised that recycled denim is exceptional insulation.  It's a great technique to recycle and operates the same way that fiberglass insulation does.  It's likewise sold in large batts. This insulation is extra costly when compared to the previous two listed above, and possesses an R-value of 3 per inch.  Do note that it can be more difficult to locate than other sorts of insulation.
+
+Mineral wool holds an R-value of 3.3 per inch.  It is more costly than other kinds of insulation.  While it costs between 25 to 45% more than fiberglass insulation, it's flame-resistant and additionally repels water and mold.  As an added benefit, it is simpler to install than fiberglass.
+
+Spray foam insulation can also be used for an attic insulation service.  This possesses an R-value of 3.5 to 6.5.  Many like this insulation as it's excellent for sealing up holes.
+
+No matter what kind of insulation you pick for your attic, be sure to look for a professional attic insulation service to assist you to install it.  They'll be able to give you the best sort of insulation for your needs.
