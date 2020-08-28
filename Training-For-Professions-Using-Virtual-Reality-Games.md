@@ -1,0 +1,15 @@
+For most people, when you hear about virtual reality games, you assume those using them are gamers.  However, this is not always the case.  What if I told you that virtual reality games are used in many professions to give individuals an experience that is related to their field?  
+
+Many in the medical field are using virtual reality games as a way to train doctors, nurses, and others in this field.  This enables the medical student to have an experience much like that of the operating room while doing no harm.  They can see and feel what surgery would look like.  It is a great experience for them to have.  This hands-on exposure will provide the student with the latest technology in order to have involvement in an immersive experience.  
+
+You may wonder how a student can use virtual reality games to enhance their learning.  A student will need to wear a pair of virtual reality glasses.  They are also required to wear a data glove.  This will allow them to perform surgery in a three-dimensional space.  Their professors are able to teach them new techniques this way, allowing them to test them out as well.  It is also a great way for their professors to assess how they have done. 
+
+Other tools that may be used during this gaming include software such as HumanSim. With this software, the surgeon student will be able to feel what it actually feels like during surgery.  Surgical instruments are duplicated in this software so the student actually feels the instrument going into the skin.  Feedback is provided in order to give the student the best possible experience and for them to learn better. 
+
+Many doctors will also use virtual reality games to help them stay on top of new trends in surgery.  Or if they have not done a particular surgery, or need a refresher on skills they learned years ago, they can use this method to maintain these skills.  VR gaming will allow surgeons to stay ahead of the game so they can help patients.  This is great news as it is predicted that in the next five years there will be a surgeon shortage.  
+
+By using virtual reality games for training, there is no risk.  A student is able to perform surgery while learning the ropes of it without actually putting anyone in danger.  By using a virtual patient, a person does not have to worry about making a mistake and harming them.  Students have said that through the use of virtual reality gaming, they are able to gain confidence in the field while learning more about actual procedures.  
+
+The great thing about using virtual reality for surgeons and hospital staff is that it can be used one on one or in a group setting.  
+
+[Virtual reality gaming](https://xgsvrcade.com/games/) is much more than a person sitting around playing games with their friends.  It is a learning experience that can provide amazing expertise in the medical field.
