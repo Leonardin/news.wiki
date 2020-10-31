@@ -1,0 +1,15 @@
+If you have back discomfort, you know it's no laughing matter.  It may strike out of the blue just relaxing on a bench or in a car.  Or it can come out of nowhere while walking the dog or playing catch with the kids.  No matter what the reason is, it can hurt a lot and be very aggravating.  But the great news is there are different back pain management activities that can be performed in order to improve the backbone and core muscles.
+
+One back pain management activity that is simple to perform is the knee hug.  Begin by laying on your back on an exercise mat.  Raise the knees up so they are bent.  Slowly raise a knee towards the heart to give it a hug.  Keep a backbone that's touching the mat and stay for 5 seconds. Release and continue on the opposing side.  Finally, do both limbs at the same time.
+
+Another back pain management activity that can be performed is the rotational twist.  In this activity, you start using the same method as the activity listed above.  Lightly push the knees to one side of the body, maintaining your shoulders which should be driven firmly into the ground.  Stay in this state for up to 10 seconds.  Then lower the knees down to where you began.  Slowly repeat on the opposing side.  This is a fabulous stretch to really decrease your posterior discomfort.
+
+In the bridge application, you start once again by laying on the ground.  As you squeeze the glutes and the abs, lift your pelvis up so there's a direct line between the knees and shoulders.  Take three or four deep breaths, maintaining the stretch.  Slowly release the hips to the beginning posture.
+
+The lying lateral leg lift will do more than just stretching the legs.  Commence by laying on your side, with your legs together.  You'll be required to place the lower leg so it's somewhat curved.  Contract the core muscles by drawing in the belly button.  Keeping the upper leg extended, gradually elevate it around 18 inches off the floor.  Stay for 3 seconds, then gradually lower down to the original state.
+
+The cat stretch is a famous back pain management activity.  Begin by getting down on all fours.  Maintain the knees at hip-width apart and round the spine.  The navel should be pulled up towards the spine. Begin to relax the core muscles and allow them to move so the backbones make a flat table.  Do this workout 4 to 6 times per day.
+
+Crunches are also an excellent activity to do if you can.  Commence by laying on the ground flat. Fix the hands behind the scalp and gradually lift the shoulders up.  While doing this, you can let your breath out.  While lowering the head and shoulders down, inhale.  Repeat 10 to 12 rounds.
+
+If you have a sore back, it is an excellent idea to do these [back pain management](https://mygenesismedical.com/services/advanced-pain-management/back-pain-management/) activities.  They'll boost the back strength to make your core muscles stronger than ever.  By doing only a few sets every other day, you can tone up your back and make it stronger than ever.
