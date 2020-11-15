@@ -1,0 +1,15 @@
+If your work office is feeling a bit boring, you may wish to spice it up a bit.  There are many unique and creative things that you can do to make your employees enjoy coming into work.  Here a furniture installation service shared with us ideas they have seen while in various offices. 
+
+Does your company have a mission statement?  If so, make it highly visible to your employee.  Have it painted on the wall or use metal or wooden letters to create the vision.  This will remind your employees what your business is all about day in and day out.  Consider putting your mission in the break room, the common area, or the reception area.  
+
+If you have local artists in the area, you may want to ask them if they would consider doing a mutual on one or more of your office walls.  This will be beneficial to not only the artist, as it exposes their work, but also lets you and your employees enjoy their work.  If you have an idea, run with it.  But if you are stumped for what to place on the mural, you may be able to get good ideas from the artist.  Or you could have a contest with your employees to see who can come up with the best idea.  This will be beneficial to your employees as it says you care about their opinions. 
+
+Depending upon what your business is, you may have certain colors associated with it.  You could easily paint the interior of your company office with these colors.  Or if you do not have colors, you may have a mascot or image associated with your brand.  An example of this may be if your brands colors are pink and gray, you can paint the walls pink with gray trim.  Or if you’re a pet business, paint paw prints on the wall.  These are all great ways to decorate your office with your own brand’s personality. 
+
+You can also do a lot with your furniture, says our furniture installation service.  Consider a comfortable chaise in your break room, some plush chairs in the common area, or desks in vibrant colors that have cushions that are thick and comfortable.  All of these will allow your employees to be comfortable while they are working. 
+
+Add plants to the office to give it a fresh and inviting feeling.  Succulents are a great way to do this as they are small and come in a variety of shapes.  They can be placed on a desk, on a windowsill, or hung on the wall.  
+
+If you struggle with creativity as a boss, you can always ask for input from your employees.  Our furniture installation service says they have heard of excellent ideas from employees.  You can always give them a budget on how they want to decorate their own private space.  
+
+If you are looking to inspire your employees, consider any of the ideas listed above.  Our [furniture installation service](https://qualityinstallers.net/office-furniture-installers-in-los-angeles-california/) says that these ideas keep employees excited about coming to work.  And that means more productivity from them, which makes a better workforce.
