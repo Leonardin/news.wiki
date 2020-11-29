@@ -1,0 +1,15 @@
+Colors affect your mood and how you are feeling tremendously.  This is why it is very important to pick the right colors when designing your home.  Here we have listed some of the best color combinations for a home builder to take an everyday house from just OK to fabulous!
+
+One of the first color combinations we can not get enough of is indigo and white.  Simple, yet so gorgeous.  We have seen this used in bedrooms quite a bit, but it is also perfect for a bathroom or living room.  A home builder can use this color combination for ambiance and coziness.  Think of painting one wall indigo with the rest of the walls white.  This will be a soothing color combination that you will love for years to come. 
+
+And we absolutely can not forget lavender and off-white.  This is another color combination that can be utilized in the bedroom as it will promote good sleep since the colors are soft.  Pair up one off-white wall with three lavender walls.  Or be more adventurous and do a chevron pattern on one wall with off-white walls on the other three.  This will look amazing and is a color combination that any home builder can use in various rooms. 
+
+We are a huge fan of muted green.  And when it is paired up with brown, it is even better.  This would look great in a kitchen area.  Think of a breakfast nook where the bench is painted muted green accented with brown pillows.  Or use the muted green to paint your kitchen cabinets.  You can also accent doors with the muted green or find lamps in this shade.  
+
+A home builder may also appreciate the color combination of coral and gray.  This is a simple combination that is very inviting.  It looks great in the bathroom, living room, bedroom, entryway, laundry room, or pantry.  If you are unsure about the coral, use it as an accent color.  Paint the walls gray and use the coral in the curtains, throw pillows, candles, blankets, and more.  
+
+Burgundy and beige is another combo we go gaga over.  This would look nice in an elegant dining room, living room, or bedroom.  Use burgundy and beige paint to place stripes on the wall.  Or find a patterned wallpaper with burgundy flowers that contains beige.  This is the perfect color combination of light and dark.  
+
+We love dark blue and yellow paired up together.  This color combination just has an awe factor to it.  Perfect for a boy’s room, den, or family room.  Stripes painted with the two colors, or two walls dark blue and two walls yellow would look good well.  Or consider painting one wall blue and painting yellow circles or vice versa.  
+
+A [home builder](https://vitalehomes.com/rose-haven/) has many color combinations that they can pick from when they are designing their home.  The ones listed above are some of our favorites, but there are many others, such as sunny yellow and light blue or sage green, brown, and tan.  Just think of the colors that you like and run with it!  
