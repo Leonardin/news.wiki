@@ -16,4 +16,4 @@ Add a pop of color to your cabinets.  Many choose brown, black, or white cabinet
 
 If you have the money to spare, consider adding a fireside tub.  These are perfect for nights where you just want to relax.  Indulge in a glass of wine and read a good book while you let all your stress melt away.  
 
-A bathroom remodel can be a fun project to take on.  With so many unique looks, you can pick the one that is right for you.  If you like the looks of several types of bathrooms, incorporate ideas from each one to create a bathroom fit just for you.
+A [bathroom remodel](https://www.hybridgc.com/bathroom_remodel_tampa/) can be a fun project to take on.  With so many unique looks, you can pick the one that is right for you.  If you like the looks of several types of bathrooms, incorporate ideas from each one to create a bathroom fit just for you.
