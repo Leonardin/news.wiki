@@ -1,0 +1,15 @@
+If you have been injured in an accident, many times it will go to court.  However, if you are injured quite badly, the last thing you want to do is make time for court.  You may just want to concentrate on healing and feeling better.  You may wonder if instead of going to court if your personal injury attorney can not settle for you in mediation.  
+
+Mediation is the process of resolving a dispute between yourself and another party. This will occur before your case goes before a judge.  Many times this process is mandated before a judge will even consider presiding over your case.  But in some cases, your personal injury attorney will tell you that it is voluntary. 
+
+The good thing about meditation is that it allows people to save time and money.  For some cases, it can take months to appear before a judge.  And with Covid in full force, you may just be waiting even longer right now.  
+
+You will also want to be advised that going to court can be a lengthy process.  You may have to attend for a few days, and that all adds up in money.  Many are in high hopes that if their case goes to trial, they will be compensated more.  Sometimes this is true, but when you look at the time factor and the extra work, you are looking at paying your personal injury attorney more.  And you are not guaranteed that your case will be held near your town, so you may also have a bit of traveling expenses as well. 
+
+If your case goes to mediation, your personal injury attorney and the other party’s attorney will need to agree on whom the mediator should be.  Thus, this person will be a neutral third party who will be unbiased. Both attorneys will agree on a time, place, and date that is convenient for them and their clients. At this meeting, the mediator will acquaint everyone, stating what the roles are in the case.  The mediator can not make any decisions on their own.  They must have approval from both parties.  Once they have heard both sides of the story, they can provide solutions that they feel would work.  Neither attorney is obligated to accept them if they do not feel that they are right for their clients.  
+
+Many attorneys will advise on going to mediation.  This is because you are not guaranteed to win your case.  While some lawyers do not get paid unless you win, you also have to think about yourself and how you will not be paid either. 
+
+If you are not able to agree upon a solution, your case will then go to court.  The judge will have the right to ask for another round of mediation if they desire to.  At your court hearing, anything you have said in mediation can not be used against you.  
+
+If you have been hurt in an accident, you may need a [personal injury attorney](https://rojaslawgroup.com/attorney-profile/) to look out for your financial well-being.  With their help, you can be compensated for medical bills, loss of work, and more.
