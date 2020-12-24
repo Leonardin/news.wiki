@@ -1,3 +1,4 @@
+> # What should we expect from SEO
 More than half of the reputable business companies invest in SEO service companies. We are living in an age where the use of social media and search engines is at its peak. No matter whether we are looking for a restaurant, a shopping place, a doctor, or any other product. The first thing that we do is, search that particular product or service on the search engines. Therefore, it is necessary to know details about search engine optimization and its benefits for your business. Are you ready to learn details about SEO? Do you want to know what will be the benefits of hiring a company? Then you have landed at the right place. 
 
 Definition 
