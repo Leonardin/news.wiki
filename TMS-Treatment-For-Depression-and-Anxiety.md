@@ -1,0 +1,16 @@
+Many questions arise when individuals speak about depression and anxiety.  They may wonder why they are depressed in the first place, or why they are anxious all the time.  For others, they simply do not want to discuss it.  They feel like an outcast or that it is not normal to have those behaviors when in actuality, many suffer from both.  Many just want to know how to feel better.  Luckily, there is a TMS treatment that has a high success rate!
+ 
+TMS treatment was first FDA approved in 2008.  It is non-invasive outpatient therapy.  TMS treats not only depression and anxiety, but also OCD, ADHD, schizophrenia, and pain conditions such as fibromyalgia.  It may be used by itself or with other treatments, such as medications or talk therapy.  Doctors often turn to TMS treatment when all other treatments have failed. 
+ 
+If an individual is not informed about TMS, they may confuse it with electroconvulsive therapy.  This therapy is often not safe as there are many side effects.  It can also cause memory loss.  In electroconvulsive therapy, an individual has brief electrical stimulations delivered to the brain while they are under anesthesia.  They are also given a muscle relaxer. This medical procedure was used when other treatments for severe depression or bipolar disorder did not work.  During this process, a brief seizure is introduced.  Changes in brain chemistry were thought to reverse symptoms of various mental conditions.  
+ 
+ 
+Many have been scared to try the treatment as they feel they are getting shocked.  So when a doctor tells them they are a candidate for TMS treatment, they immediately decide against it.  They have assumed that the two treatments are the same.
+
+With TMS treatment, it can also help those that suffer from other conditions besides mental conditions.  Anyone with chronic pain can have TMS treatments done to assist in lowering the pain.  Fibromyalgia patients are a great candidate for this treatment.  Many have seen positive effects when they combine this procedure with other therapies, such as yoga, massage, supplementation of vital vitamins, acupuncture, relaxation techniques, aromatherapy, and biofeedback. 
+
+With TMS treatment, you are treated 5 days a week for 4 to 6 weeks.  Each session will last under an hour, with many only lasting 20 minutes.  After the treatment is done, you may return to your normal activities.  Side effects are often mild, such as a headache or discomfort where the coil was placed on the head.  
+
+If you have a history of seizures or family history, let your doctor know.  You will also not be eligible if you have any metal devices implanted in them.  If you are pregnant, you should also not consider doing TMS therapy.  
+
+If you suffer from depression or anxiety, know that there is a good outlook for it.  While certain treatments are not for everyone, you can combine treatments to come up with a customized plan for you.  Talk to your doctor about [TMS treatment](https://www.thetmsadvantage.com/st-petersburg-office/) to see if it is right for you.
