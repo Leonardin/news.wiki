@@ -1,0 +1,13 @@
+Moving is an exciting time in your life.  No matter if it is a first move or your tenth move, it is filled with lots of emotions.  While you may be sad about leaving an area, you are happy to be starting a new chapter in your life.  Here is some advice from a moving company about renting vs. buying a home. 
+
+Now, let us first say that only you can truly decide if renting or buying is right for you.  For some people, it will be clear cut on what they want or need to do.  For others, it can be a tough decision.  But, taking the time to think clearly about what you want, says a moving company, is what you need to do. 
+
+There are so many factors that you’ll want to consider before making the choice.  The first one is your commitment level.  Can you see yourself living in that city for years to come?  Or do you feel that you will only be there for a year or two before you move on?  If you will be living in that area for a long time, buying a home may be an option for you. But if you are going to be moving in a year or two, you may want to stick with renting. 
+
+And speaking of commitment, do you want to commit to a mortgage payment and all that goes with it?  You will have property taxes to pay, along with homeowners insurance.  And you will be responsible for anything that goes wrong.  If your furnace breaks down, you will be responsible for purchasing a new one.  If your dishwasher starts leaking, you will have to pay the plumber to fix it.  There is a huge responsibility when having a home, so make sure you are truly committed to it. 
+
+There is a lot that also goes on when moving.  You will have a lot of stress, so a moving company says that you need to make sure that you do not have too much on your plate already.  Can you add buying a house into the mix?  Once again, this is not just a yes the house looks great thing.  You will need to take the time to make sure that you can afford it, that it is in a neighborhood that you like and trust, and that you can see yourself living there for a while.  If you are feeling overwhelmed, it may be best to rent for a while to determine where you truly want to live.  
+
+You should also look at your finances to determine if you have enough money saved up for a down payment on a home.  Or do you feel that it may be better to keep saving to have a larger down payment?
+
+All of these are questions that you need to ask yourself.  Moving is an experience that can be full of excitement, happiness, anxiety, fear, and so much more.  But a [moving company](https://2guysandavan.com/franklin-park/) will tell you that if you plan out your future, you will have more success with your move.
