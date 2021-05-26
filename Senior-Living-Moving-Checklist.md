@@ -1,0 +1,13 @@
+If you are moving a loved one to senior living, there are a lot of things that you need to consider, but many times it is often overwhelming.  Things are easy to overlook and if you are not quite sure what to take with you or how to pick a senior living moving company, the task can become quite hard.  Here we take a look at senior living moving companies checklist. 
+
+It can be in your best interest to look into a senior living moving company.  These companies can assist in moving from the start to finish.  They can help you decide what needs to be taken based on how large the new living quarters will be.  These companies also know the best places to donate items or can even help you find someone to do an estate sale.  And since no one likes to pack and unpack, the company can also take care of this for your loved one.  It is so worth the peace of mind you have knowing that it does not have to be as stressful as others have made it out to be.  
+
+When looking at moving companies, be sure to check if they are insured and licensed.  You will also want to ask them if they are capable of moving larger and heavy items.  It is a good idea to have references.  And if you have any valuables, it is a good idea to lock them in a safe or place them in a lockbox at your financial institution.  
+
+If you are taking on the task yourself of moving your loved one, label all furniture that is going.  Senior living moving companies say this is ideal so nothing gets left behind.  You can also label things that are going to storage or being donated.  The individual moving may also have items they have earmarked for someone, so putting their name on it ensures the right person will receive it.  This keeps everyone on the same page so they know exactly where everything is going.  
+
+Senior living moving companies say there are many other things you should think of when moving your loved one.  Call any utility companies and cancel services immediately after the person moves out.  Have all mail forwarded to their new residence, and provide individuals that need to know what the new address is.  This not only includes family and friends but also medical providers, lawyers, banks, or any other services your loved one uses. 
+
+Before moving your loved one, make sure to confirm with the senior living that everything they need has been received and that all documents are signed.  At this time, you can ask the senior living coordinator if there are any codes that family members will need to get into the residence or if there are visiting hours.  
+
+If you use this checklist provided by a [senior living moving](https://2guysandavan.com/senior-living-facility-moving/) company, you can rest assured that your loved one’s move will go as smoothly as possible. 
